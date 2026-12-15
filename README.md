@@ -7,7 +7,7 @@ Hands-on Azure labs I am building to sharpen my cloud engineering skills. Each l
 | # | Lab | Topics | Status |
 |---|---|---|---|
 | 1 | [Private Azure Storage](01-private-storage/) | Private endpoint, private DNS, managed identity, RBAC | Complete |
-| 2 | Networking | Hub-spoke VNets, NSGs, peering | Planned |
+| 2 | [Hub and Spoke Networking](02-networking/) | Peering, route tables, NSGs, Linux router | Complete |
 | 3 | Entra ID | PIM, MFA, Conditional Access | Planned |
 | 4 | Azure DevOps | YAML pipeline, Bicep, workload identity federation | Planned |
 
